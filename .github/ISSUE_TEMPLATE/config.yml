@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "安全与隐私 · Security and privacy"
+    url: https://github.com/Fac1ng/codex-kitchen/security/advisories/new
+    about: "通过 GitHub 私下报告安全问题 · Send a private report through GitHub"
